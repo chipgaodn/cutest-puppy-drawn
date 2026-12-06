@@ -267,7 +267,7 @@ const EAR_IN: RGB = [232, 185, 106];
 const CREAM: RGB = [251, 238, 211];
 const DARK: RGB = [46, 32, 25];
 const EYE: RGB = [36, 22, 16];
-const IRIS: RGB = [122, 74, 38];
+const IRIS: RGB = [138, 90, 48];
 const PUPIL: RGB = [22, 13, 8];
 const RIM: RGB = [185, 138, 82];
 const NOSE_C: RGB = [46, 32, 25];
@@ -423,7 +423,7 @@ function drawEye(cx: number, cy: number): void {
   ellipse(cx, cy, 54, 58, EYE, 1, 1.6);
   ellipse(cx, cy - 4, 42, 46, IRIS, 0.92, 2);
   ellipse(cx, cy - 2, 28, 32, PUPIL, 1, 1.6);
-  circle(cx - 16, cy - 22, 15, WHITE, 0.95);
+  circle(cx - 16, cy - 22, 17, WHITE, 0.95);
   circle(cx + 16, cy + 16, 7, WHITE, 0.9);
   // Upper lid shading: a soft fur arc over the top of the eye.
   bezierStroke([cx - 52, cy - 34], [cx - 28, cy - 62], [cx + 28, cy - 62], [cx + 52, cy - 34], 7, FUR_DARK, 0.55);
@@ -438,7 +438,7 @@ function drawFace(): void {
   // Nose.
   ellipse(512, 508, 44, 32, NOSE_C);
   poly([[482, 528], [542, 528], [512, 550]], NOSE_C);
-  ellipse(496, 498, 13, 8, WHITE, 0.75, 3);
+  ellipse(492, 494, 14, 9, WHITE, 0.75, 3);
   // Philtrum + smile.
   line(512, 540, 512, 560, 5, MOUTH, 0.9);
   bezierStroke([512, 558], [498, 580], [482, 584], [466, 574], 5, MOUTH, 0.9);
